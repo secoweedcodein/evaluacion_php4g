@@ -5,17 +5,26 @@ include("conexion.php");
 <!DOCTYPE html>
 <html>
 <head>
-    <title>Evaluación PHP</title>
+</style>
+    <title>📦Sistema de Gestión de Productos</title>
+    <link rel="stylesheet" href="css/style.css">
+
+
+</style>
 </head>
 <body>
 
-<h1>Sistema de Productos</h1>
+<div class="contenedor">
 
-<h2>✅ Conexión exitosa a la base de datos</h2>
+    <h1>Sistema de Productos</h1>
 
-<a href="crear_producto.php">
-    <button>Registrar Producto</button>
-</a>
+    <h2>✅ Conexión exitosa a la base de datos</h2>
+
+    <a href="crear_producto.php">
+        <button>Registrar Producto</button>
+    </a>
+
+</div>
 
 </body>
 </html>
